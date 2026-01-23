@@ -17,6 +17,9 @@ function onOpen(e) {
     .addItem('⚙️ Setup Configuration', 'showSetupDialog')
     .addItem('📋 View Last Sync Info', 'showLastSyncInfo')
     .addSeparator()
+    .addItem('⚖️ Create Rebalancing Analysis', 'createRebalancingAnalysis')
+    .addItem('🔄 Refresh Rebalancing Analysis', 'refreshRebalancingAnalysis')
+    .addSeparator()
     .addItem('⏰ Enable Daily Auto-Sync', 'enableDailySync')
     .addItem('🛑 Disable Daily Auto-Sync', 'disableDailySync')
     .addToUi();

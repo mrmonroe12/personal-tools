@@ -6,7 +6,7 @@
 set -e  # Exit on error
 
 # Configuration
-PROJECT_ID="${GCP_PROJECT_ID:-vanguard-portfolio-sync}"
+PROJECT_ID="${GCP_PROJECT_ID:-mm-app-21345}"
 FUNCTION_NAME="portfolio-sync"
 REGION="us-central1"
 RUNTIME="nodejs20"
